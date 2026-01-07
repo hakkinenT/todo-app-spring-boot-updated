@@ -1,4 +1,4 @@
-package com.example.todoapp.exceptions.models;
+package com.example.todoapp.exceptions.errors;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

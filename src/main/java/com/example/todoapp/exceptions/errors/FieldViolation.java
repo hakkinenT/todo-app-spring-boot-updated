@@ -1,4 +1,7 @@
 package com.example.todoapp.exceptions.errors;
 
-public class FieldViolation {
+public record FieldViolation (
+        String field,
+        String message
+){
 }

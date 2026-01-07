@@ -1,7 +1,7 @@
 package com.example.todoapp.services;
 
-import com.example.todoapp.exceptions.customs.DatabaseException;
-import com.example.todoapp.exceptions.customs.ResourceNotFoundException;
+import com.example.todoapp.exceptions.domain.DatabaseException;
+import com.example.todoapp.exceptions.domain.ResourceNotFoundException;
 import com.example.todoapp.models.dtos.TaskCreateDTO;
 import com.example.todoapp.models.dtos.TaskResponseDTO;
 import com.example.todoapp.models.dtos.TaskUpdateDTO;

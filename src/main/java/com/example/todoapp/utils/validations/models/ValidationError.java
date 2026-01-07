@@ -1,6 +1,6 @@
 package com.example.todoapp.utils.validations.models;
 
-import com.example.todoapp.exceptions.models.CustomError;
+import com.example.todoapp.exceptions.errors.CustomError;
 import com.example.todoapp.utils.validations.dtos.FieldErrorDTO;
 import lombok.Getter;
 
